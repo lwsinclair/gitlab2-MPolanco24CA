@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_customer_count",
+  "source_file": "Customer_Count.sql",
+  "source_blob_sha": "9dec8253765ef2d9c81c283b39fae88833950494",
+  "source_commit": "c1708aec1d24c0c47c82974cae6c54b625e7a5e7",
+  "tier": "real_data",
+  "notes": "Customer_Count.sql counts rows in sakila.customer (an external MySQL sample DB on the author's machine). Substituted a 6-row mock `customer` table via inline DATALINES and ran the author's count(*) logic through PROC SQL. Output: customer_count=6. Deterministic across two POSTs."
+}
